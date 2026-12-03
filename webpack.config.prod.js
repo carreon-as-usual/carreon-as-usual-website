@@ -23,6 +23,8 @@ module.exports = merge(common, {
         { from: 'aaalaat.html', to: 'aaalaat.html'},
         { from: 'cryptid_country.html', to: 'cryptid_country.html'},
         { from: 'disrepair.html', to: 'disrepair.html'},
+	{ from: 'life_sim.html', to: 'life_sim.html'},
+	{ from: 'dinosaur.html', to: 'dinosaur.html'},
       ],
     }),
   ],
