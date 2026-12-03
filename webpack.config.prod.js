@@ -21,6 +21,8 @@ module.exports = merge(common, {
         { from: '404.html', to: '404.html' },
         { from: 'site.webmanifest', to: 'site.webmanifest' },
         { from: 'aaalaat.html', to: 'aaalaat.html'},
+        { from: 'cryptid_country.html', to: 'cryptid_country.html'},
+        { from: 'disrepair.html', to: 'disrepair.html'},
       ],
     }),
   ],
