@@ -115,7 +115,7 @@ body {
   --outline-color: #2b2b2b;
   background:  radial-gradient(farthest-corner at 15% 15%, #0c0c0c,#1b1b1b);
   border: 5px solid var(--outline-color);
-  border-radius: 15px;
+  /*border-radius: 15px;*/
   overflow: hidden;
   transition: transform .3s linear, box-shadow .3s linear;
   display: flex;
@@ -172,7 +172,7 @@ body {
   --border-color: #1c1c1c;
   background: #d3d3d3 radial-gradient(farthest-corner at 15% 15%,var(--card-color),#1b1b1b);
   border: 7px inset var(--border-color);
-  border-radius: 15px;
+  /*border-radius: 15px;*/
   overflow: hidden;
   box-shadow: 6px 6px 0 #00000083;
   transition: transform .7s ease-in-out, box-shadow .7s ease-in-out;
@@ -226,7 +226,7 @@ body {
 .contact-card {
   background:  radial-gradient(farthest-corner at 15% 15%, #0c0c0c,#1b1b1b);
   border: 5px solid #0a0a0a;
-  border-radius: 15px;
+  /*border-radius: 15px;*/
   overflow: hidden;
   transition: transform .3s linear, box-shadow .3s linear;
   display: flex;
